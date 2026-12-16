@@ -2,6 +2,11 @@
 
 A modern, fully responsive **one-page website** for showcasing plants and gardening products. Built with **TailwindCSS 4** and plain JavaScript, this landing page features a clean design, smooth interactions, and easy-to-update content.
 
+ ## Live Demo
+
+You can view the live demo hosted on GitHub Pages:
+**https://muntahash.github.io/plants-landing-page/**
+
 ## Features
 
 - Fully responsive design (mobile & desktop)
@@ -20,7 +25,4 @@ A modern, fully responsive **one-page website** for showcasing plants and garden
 - SwiperJS
 - Remix Icon CDN
 
- ## Live Demo
 
-You can view the live demo hosted on GitHub Pages:
-**https://muntahash.github.io/plants-landing-page/**
